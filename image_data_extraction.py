@@ -2,8 +2,9 @@ from groq import Groq
 import base64
 import os
 
-# Initialize Groq client
-client = Groq(api_key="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")
+from dotenv import load_dotenv
+
+load_dotenv()
 
 image_path = r"Multi-dimensional-rag\pages_with_images\page_63.jpg"
 with open(image_path, "rb") as f:
