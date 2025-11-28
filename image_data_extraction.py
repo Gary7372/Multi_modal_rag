@@ -4,7 +4,12 @@ import os
 
 from dotenv import load_dotenv
 
+# Load environment variables from .env file
 load_dotenv()
+api_key = os.getenv("GROQ_API_KEY")
+
+# Initialize Groq client
+client = Groq(api_key=api_key)
 
 image_path = r"Multi-dimensional-rag\pages_with_images\page_63.jpg"
 with open(image_path, "rb") as f:
